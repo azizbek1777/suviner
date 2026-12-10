@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE SOUVENIR — Premium Suvenirlar va Sovg'alar Do'koni</title>
+    <!-- Google Fonts: Cormorant Garamond (Luxury Serif) & Plus Jakarta Sans (Modern Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="ri-vip-crown-2-line"></i></span>
+                LUXE <span>SOUVENIR</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#categories" class="nav-link">Kategoriyalar</a></li>
+                    <li><a href="#products" class="nav-link">Mahsulotlar</a></li>
+                    <li><a href="#bestsellers" class="nav-link">Mashhurlar</a></li>
+                    <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+                    <li><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+                <button class="nav-close" id="nav-close"><i class="ri-close-line"></i></button>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="search-toggle" aria-label="Qidiruv">
+                    <i class="ri-search-line"></i>
+                </button>
+                <button class="icon-btn cart-btn" id="cart-toggle" aria-label="Savatcha">
+                    <i class="ri-shopping-bag-3-line"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="icon-btn mobile-toggle" id="nav-toggle" aria-label="Menyu">
+                    <i class="ri-menu-4-line"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Expanding Search Bar -->
+        <div class="search-overlay" id="search-overlay">
+            <div class="container search-box">
+                <i class="ri-search-line"></i>
+                <input type="text" id="global-search-input" placeholder="Suvenir nomini yozing (masalan: Rishton lagani, shaxmat, haykalcha)...">
+                <button id="search-close"><i class="ri-close-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-content reveal-left">
+                <span class="hero-badge">Eksklyuziv Kolleksiya 2026</span>
+                <h1 class="hero-title">Har bir sovg‘ada <span>alohida hikoya</span></h1>
+                <p class="hero-subtitle">
+                    O‘zbekistonning eng mohir ustalari qo‘l mehnati va zamonaviy hashamat uyg‘unligi. Yaqinlaringiz va hamkorlaringiz uchun unutilmas premium esdaliklar.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        Xarid qilish <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                    <a href="#bestsellers" class="btn btn-glass">
+                        Top kolleksiya
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Qo‘l mehnati</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>5,000+</h3>
+                        <p>Mamnun mijozlar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>24 soat</h3>
+                        <p>Tezkor yetkazish</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper reveal-right">
+                <div class="hero-card-glass">
+                    <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=85" alt="Premium Suvenir" class="hero-img">
+                    <div class="floating-tag tag-top">
+                        <i class="ri-verified-badge-fill"></i>
+                        <div>
+                            <strong>Sertifikatlangan</strong>
+                            <span>Asl hunarmandchilik</span>
+                        </div>
+                    </div>
+                    <div class="floating-tag tag-bottom">
+                        <span class="gold-dot"></span>
+                        <div>
+                            <strong>Premium Qadoq</strong>
+                            <span>Bepul sovg'a qutisi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORIYALAR -->
+    <section class="section categories-section" id="categories">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Saralangan yo‘nalishlar</span>
+                <h2 class="section-title">Eksklyuziv Kategoriyalar</h2>
+            </div>
+
+            <div class="categories-grid reveal-up" id="categories-grid">
+                <div class="category-card active" data-category="all">
+                    <div class="cat-icon"><i class="ri-apps-2-line"></i></div>
+                    <h4>Barchasi</h4>
+                    <span>30 ta mahsulot</span>
+                </div>
+                <div class="category-card" data-category="Milliy suvenirlar">
+                    <div class="cat-icon"><i class="ri-ancient-pavilion-line"></i></div>
+                    <h4>Milliy suvenirlar</h4>
+                    <span>Sharqona ruh</span>
+                </div>
+                <div class="category-card" data-category="Magnitlar">
+                    <div class="cat-icon"><i class="ri-compass-3-line"></i></div>
+                    <h4>Magnitlar</h4>
+                    <span>Esdalik ramzlari</span>
+                </div>
+                <div class="category-card" data-category="Haykalchalar">
+                    <div class="cat-icon"><i class="ri-trophy-line"></i></div>
+                    <h4>Haykalchalar</h4>
+                    <span>Bronza va chinni</span>
+                </div>
+                <div class="category-card" data-category="Qo‘l mehnati buyumlari">
+                    <div class="cat-icon"><i class="ri-hand-heart-line"></i></div>
+                    <h4>Qo‘l mehnati</h4>
+                    <span>Noyob san'at</span>
+                </div>
+                <div class="category-card" data-category="Sovg‘a to‘plamlari">
+                    <div class="cat-icon"><i class="ri-gift-2-line"></i></div>
+                    <h4>Sovg‘a to‘plamlari</h4>
+                    <span>VIP qutilar</span>
+                </div>
+                <div class="category-card" data-category="Esdalik sovg‘alari">
+                    <div class="cat-icon"><i class="ri-sparkling-2-line"></i></div>
+                    <h4>Esdalik sovg‘alari</h4>
+                    <span>Unutilmas onlar</span>
+                </div>
+                <div class="category-card" data-category="Yog‘och buyumlar">
+                    <div class="cat-icon"><i class="ri-leaf-line"></i></div>
+                    <h4>Yog‘och buyumlar</h4>
+                    <span>O‘ymakorlik san'ati</span>
+                </div>
+                <div class="category-card" data-category="Premium sovg‘alar">
+                    <div class="cat-icon"><i class="ri-vip-diamond-line"></i></div>
+                    <h4>Premium sovg‘alar</h4>
+                    <span>Oltin va kumush</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM CAROUSEL (ENG MASHHUR 10 TA SUVENIR) -->
+    <section class="section carousel-section" id="bestsellers">
+        <div class="container">
+            <div class="section-header-flex reveal-up">
+                <div>
+                    <span class="section-tag">Eng ko‘p sotilganlar</span>
+                    <h2 class="section-title">Top 10 Mashhur Suvenirlar</h2>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="carousel-prev" aria-label="Oldingi"><i class="ri-arrow-left-s-line"></i></button>
+                    <button class="carousel-btn" id="carousel-next" aria-label="Keyingi"><i class="ri-arrow-right-s-line"></i></button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper reveal-up">
+                <div class="carousel-track" id="carousel-track">
+                    <!-- JS orqali 10 ta mashhur mahsulot yuklanadi -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAHSULOTLAR KATALOGI (30 TA MAHSULOT) -->
+    <section class="section products-section" id="products">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">To‘liq kolleksiya</span>
+                <h2 class="section-title">Premium Suvenirlar Katalogi</h2>
+            </div>
+
+            <!-- Filter va Saralash paneli -->
+            <div class="filter-bar glass-panel reveal-up">
+                <div class="filter-search">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" id="catalog-search" placeholder="Katalogdan qidirish...">
+                </div>
+
+                <div class="filter-controls">
+                    <select id="category-select" class="custom-select">
+                        <option value="all">Barcha kategoriyalar</option>
+                        <option value="Milliy suvenirlar">Milliy suvenirlar</option>
+                        <option value="Magnitlar">Magnitlar</option>
+                        <option value="Haykalchalar">Haykalchalar</option>
+                        <option value="Qo‘l mehnati buyumlari">Qo‘l mehnati buyumlari</option>
+                        <option value="Sovg‘a to‘plamlari">Sovg‘a to‘plamlari</option>
+                        <option value="Esdalik sovg‘alari">Esdalik sovg‘alari</option>
+                        <option value="Yog‘och buyumlar">Yog‘och buyumlar</option>
+                        <option value="Premium sovg‘alar">Premium sovg‘alar</option>
+                    </select>
+
+                    <select id="sort-select" class="custom-select">
+                        <option value="default">Saralash: Standart</option>
+                        <option value="price-asc">Narx: Arzondan qimmatga</option>
+                        <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                        <option value="rating">Eng yuqori reyting</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-info-bar">
+                <p id="products-count-text">Jami 30 ta mahsulot ko‘rsatilmoqda</p>
+                <button class="reset-filter-btn" id="reset-filters" style="display: none;">Filtrlarni tozalash</button>
+            </div>
+
+            <!-- 30 ta mahsulot gridi -->
+            <div class="products-grid" id="products-grid">
+                <!-- JS orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images reveal-left">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Hunarmandchilik san'ati">
+                    </div>
+                    <div class="about-experience-badge glass-panel">
+                        <span class="exp-num">12+</span>
+                        <span class="exp-text">Yillik tajriba va mukammallik</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal-right">
+                    <span class="section-tag">Biz haqimizda</span>
+                    <h2 class="section-title">LUXE SOUVENIR — San’at va Hashamat Uyg‘unligi</h2>
+                    <p class="about-desc">
+                        Biz shunchaki suvenir sotmaymiz — biz asrlar davomida sayqallangan milliy qadriyatlar va zamonaviy estetika mujassam bo‘lgan san’at asarlarini taqdim etamiz. Har bir buyum tajribali ustalar tomonidan alohida mehr bilan yaratiladi.
+                    </p>
+
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="ri-shield-check-line"></i></div>
+                            <div>
+                                <h4>100% Sifat va Ishonch</h4>
+                                <p>Har bir mahsulot sifat nazoratidan o‘tadi va maxsus kafolat sertifikati bilan taqdim etiladi.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="ri-truck-line"></i></div>
+                            <div>
+                                <h4>Tez va Xavfsiz Yetkazib Berish</h4>
+                                <p>Toshkent shahri bo‘ylab 3 soat ichida, O‘zbekistonning barcha viloyatlariga 24 soat ichida yetkazamiz.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="ri-gift-line"></i></div>
+                            <div>
+                                <h4>Hashamatli Sovg‘a Qadoqlash</h4>
+                                <p>Barcha buyurtmalar oltin naqshli maxsus premium qutilarda va tabrik kartochkasi bilan bezatiladi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MIJOZLAR FIKRI (CAROUSEL) -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Mijozlarimiz e’tirofi</span>
+                <h2 class="section-title">Biz Haqimizda Nima Deyishadi?</h2>
+            </div>
+
+            <div class="testimonials-container reveal-up">
+                <div class="testimonials-track" id="testimonials-track">
+                    <div class="testimonial-card glass-panel">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Xorijiy hamkorlarimiz uchun VIP sovg‘a to‘plamini buyurtma qildik. Qadoqlanishi ham, ichidagi qo‘l mehnati lagan ham shunchaki san’at asari! Rahmat LUXE SOUVENIR!"</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">AK</div>
+                            <div>
+                                <h5>Azizbek Karimov</h5>
+                                <span>Tadbirkor, Toshkent</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-panel">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Otamning yubileyiga yog‘och o‘ymakorlik shaxmat to‘plamini oldim. Sifati Apple mahsulotlaridek mukammal ishlangan, yetkazib berish esa juda tez bo‘ldi."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">MR</div>
+                            <div>
+                                <h5>Madina Rustamova</h5>
+                                <span>Arxitektor, Samarqand</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-panel">
+                        <div class="stars">
+                            <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        </div>
+                        <p class="review-text">"Bronza haykalcha va mis ko‘za oldim. Haqiqiy hashamat va milliy ruh sezilib turadi. Sayt ham juda qulay, narxlari esa sifatiga to‘liq mos."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">JS</div>
+                            <div>
+                                <h5>Javohir Sodiqov</h5>
+                                <span>IT Direktor, Buxoro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-dots" id="testimonial-dots">
+                    <button class="dot active" data-index="0"></button>
+                    <button class="dot" data-index="1"></button>
+                    <button class="dot" data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="ri-vip-crown-2-line"></i></span>
+                        LUXE <span>SOUVENIR</span>
+                    </a>
+                    <p>Har bir sovg‘ada alohida hikoya. O‘zbekistonning eng sara hunarmandchilik va premium suvenirlar brendi.</p>
+                    <div class="social-links">
+                        <a href="https://t.me/luxesouvenir" target="_blank" aria-label="Telegram"><i class="ri-telegram-fill"></i></a>
+                        <a href="https://instagram.com/luxesouvenir" target="_blank" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                        <a href="tel:+998901234567" aria-label="Telefon"><i class="ri-phone-fill"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh sahifa</a></li>
+                        <li><a href="#categories">Kategoriyalar</a></li>
+                        <li><a href="#products">Barcha mahsulotlar</a></li>
+                        <li><a href="#bestsellers">Mashhur suvenirlar</a></li>
+                        <li><a href="#about">Biz haqimizda</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Kategoriyalar</h4>
+                    <ul>
+                        <li><a href="#products" onclick="filterFromFooter('Milliy suvenirlar')">Milliy suvenirlar</a></li>
+                        <li><a href="#products" onclick="filterFromFooter('Haykalchalar')">Haykalchalar</a></li>
+                        <li><a href="#products" onclick="filterFromFooter('Sovg‘a to‘plamlari')">Sovg‘a to‘plamlari</a></li>
+                        <li><a href="#products" onclick="filterFromFooter('Yog‘och buyumlar')">Yog‘och buyumlar</a></li>
+                        <li><a href="#products" onclick="filterFromFooter('Premium sovg‘alar')">Premium sovg‘alar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Aloqa ma’lumotlari</h4>
+                    <ul>
+                        <li>
+                            <i class="ri-phone-line"></i>
+                            <a href="tel:+998901234567">+998 (90) 123-45-67</a>
+                        </li>
+                        <li>
+                            <i class="ri-telegram-line"></i>
+                            <a href="https://t.me/luxesouvenir" target="_blank">@luxesouvenir_uz</a>
+                        </li>
+                        <li>
+                            <i class="ri-instagram-line"></i>
+                            <a href="https://instagram.com/luxesouvenir" target="_blank">@luxesouvenir.official</a>
+                        </li>
+                        <li>
+                            <i class="ri-map-pin-line"></i>
+                            <span>Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE SOUVENIR. Barcha huquqlar himoyalangan.</p>
+                <p>Premium Craftsmanship & Luxury Gifts</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SAVATCHA DRAWER (YON PANEL) -->
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Sizning savatchangiz <span id="drawer-cart-count">(0)</span></h3>
+            <button class="close-drawer" id="cart-close"><i class="ri-close-line"></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- JS orqali savatchadagi mahsulotlar yuklanadi -->
+        </div>
+
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Yetkazib berish:</span>
+                    <span class="free-delivery">Bepul (Premium)</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Umumiy summa:</span>
+                    <span id="cart-total-price">0 so‘m</span>
+                </div>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkout-btn">
+                Buyurtmani rasmiylashtirish <i class="ri-arrow-right-line"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAHSULOT BATAFSIL MODAL OYNASI -->
+    <div class="modal-backdrop" id="product-modal">
+        <div class="modal-content glass-panel">
+            <button class="modal-close" id="modal-close"><i class="ri-close-line"></i></button>
+            <div class="modal-body" id="modal-body">
+                <!-- JS orqali mahsulot ma'lumotlari yuklanadi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- BUYURTMA RASMIYLASHTIRISH MODAL OYNASI -->
+    <div class="modal-backdrop" id="checkout-modal">
+        <div class="modal-content checkout-modal-box glass-panel">
+            <button class="modal-close" id="checkout-close"><i class="ri-close-line"></i></button>
+            <div class="checkout-form-container">
+                <span class="section-tag">VIP Xizmat</span>
+                <h3>Buyurtmani tasdiqlash</h3>
+                <p>Menejerimiz 10 daqiqa ichida siz bilan bog‘lanib, yetkazib berish vaqtini aniqlashtiradi.</p>
+                <form id="order-form">
+                    <div class="form-group">
+                        <label>Ismingiz</label>
+                        <input type="text" id="customer-name" required placeholder="Masalan: Sardor Alimov">
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon raqamingiz</label>
+                        <input type="tel" id="customer-phone" required placeholder="+998 90 123 45 67">
+                    </div>
+                    <div class="form-group">
+                        <label>Manzil (Shahar / Tuman)</label>
+                        <input type="text" id="customer-address" required placeholder="Toshkent sh., Yunusobod tumani...">
+                    </div>
+                    <div class="checkout-total-info">
+                        <span>To‘lov summasi:</span>
+                        <strong id="checkout-modal-total">0 so‘m</strong>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Buyurtmani yuborish</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
